@@ -1,0 +1,16 @@
+#uadub-button {
+  height: 28px; padding: 0 10px; margin: 0 6px; align-self: center; vertical-align: middle;
+  border: 0; border-radius: 14px; background: rgba(255, 255, 255, .2); color: #fff;
+  font: 700 13px/28px Roboto, Arial, sans-serif; cursor: pointer;
+}
+#uadub-button:hover { background: rgba(255, 255, 255, .35); }
+#uadub-button:focus-visible { outline: 2px solid #fff; }
+#uadub-button.on { background: #ffd500; color: #111; }
+#uadub-button.floating { position: absolute; right: 12px; top: 12px; z-index: 70; background: rgba(0, 0, 0, .7); }
+#uadub-button.floating.on { background: #ffd500; }
+#uadub-text {
+  position: absolute; left: 50%; bottom: 76px; transform: translateX(-50%); z-index: 60;
+  max-width: 80%; padding: 6px 12px; border-radius: 6px; background: rgba(0, 0, 0, .75); color: #fff;
+  font: 18px/1.35 Roboto, Arial, sans-serif; text-align: center; pointer-events: none;
+}
+#uadub-text:empty { display: none; }

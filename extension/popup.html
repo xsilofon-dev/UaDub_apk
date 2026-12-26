@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<style>
+  body { width: 280px; margin: 0; padding: 16px; font: 14px/1.4 system-ui, sans-serif; }
+  label { display: block; margin: 0 0 4px; font-weight: 600; }
+  input { width: 100%; box-sizing: border-box; margin-bottom: 4px; }
+  input[type=password] { padding: 8px; }
+  p { margin: 0 0 14px; color: #555; font-size: 12px; }
+  button { padding: 8px 14px; }
+</style>
+<label for="key">Ключ Gemini API</label>
+<input id="key" type="password" autocomplete="off">
+<p>Для живішого перекладу. Безкоштовно: <a href="https://aistudio.google.com/apikey" target="_blank">aistudio.google.com/apikey</a>. Зберігається лише в цьому браузері.</p>
+<label for="original">Гучність оригіналу: <span id="value"></span></label>
+<input id="original" type="range" min="0" max="50" step="5">
+<p>Діє з наступного запуску озвучки.</p>
+<button id="save">Зберегти</button> <span id="done" role="status"></span>
+<script src="popup.js"></script>
+</html>
