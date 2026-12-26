@@ -42,6 +42,14 @@ Android-додаток, який озвучує відео з YouTube украї
 
 ## Версії
 
+**Розширення для браузера**
+
+| Версія | Файл | Що нового |
+|---|---|---|
+| 1.0 | [zip](https://github.com/xsilofon-dev/UaDub_apk/raw/main/UaDub-extension.zip) | Кнопка UA в плеєрі YouTube для Chrome і Firefox |
+
+**Android-додаток**
+
 | Версія | Реліз | Що нового |
 |---|---|---|
 | 1.2 | [v3](https://github.com/xsilofon-dev/UaDub_apk/releases/tag/v3) | Переклад через Gemini, цілі речення, вибір голосу |
