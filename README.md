@@ -18,10 +18,16 @@ Android-додаток, який озвучує відео з YouTube украї
 
 ## Розширення для Chrome і Firefox
 
-Додає кнопку **UA** в плеєр YouTube на комп'ютері. Завантажте [UaDub-extension.zip](https://github.com/xsilofon-dev/UaDub_apk/raw/main/UaDub-extension.zip) і розпакуйте.
+Додає кнопку **UA** в плеєр YouTube на комп'ютері.
 
-- **Chrome:** відкрийте `chrome://extensions`, увімкніть «Режим розробника», натисніть «Завантажити розпаковане» і виберіть папку.
-- **Firefox:** відкрийте `about:debugging#/runtime/this-firefox`, натисніть «Завантажити тимчасовий додаток» і виберіть `manifest.json`. Після перезапуску браузера розширення треба додати знову.
+**Без розпакування**
+
+- **Chrome:** завантажте [UaDub-chrome.zip](https://github.com/xsilofon-dev/UaDub_apk/raw/main/UaDub-chrome.zip), відкрийте `chrome://extensions`, увімкніть «Режим розробника» і перетягніть файл на сторінку.
+- **Firefox:** завантажте [UaDub-firefox.xpi](https://github.com/xsilofon-dev/UaDub_apk/raw/main/UaDub-firefox.xpi) (права кнопка → «Зберегти посилання як»), відкрийте `about:debugging#/runtime/this-firefox`, натисніть «Завантажити тимчасовий додаток» і виберіть файл. Після перезапуску браузера додайте знову.
+
+**З розпакуванням, якщо перше не спрацювало**
+
+Розпакуйте [UaDub-extension.zip](https://github.com/xsilofon-dev/UaDub_apk/raw/main/UaDub-extension.zip). У Chrome натисніть «Завантажити розпаковане» і виберіть папку, у Firefox виберіть у ній `manifest.json`.
 
 Ключ Gemini і гучність оригіналу налаштовуються значком розширення. Якщо в системі немає українського голосу, речення надсилаються до неофіційного голосу Google Перекладача.
 
