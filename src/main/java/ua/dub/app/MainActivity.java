@@ -170,13 +170,16 @@ public class MainActivity extends Activity {
                     for (int i = 0; i < sentences.size(); i++) {
                         if (myJob != job) return;
                         Line line = sentences.get(i);
-                        line.text = Tasks.await(translator.translate(line.text));
+                        String clean = Cleaner.clean(line.text, code.equals("en"));
+                        line.text = clean.isEmpty() ? ""
+                                : Cleaner.clean(Tasks.await(translator.translate(clean)), false);
                         if (i % 10 == 0) say("Перекладаю: " + i + " з " + sentences.size());
                     }
                 } finally {
                     translator.close();
                 }
             }
+            sentences.removeIf(line -> line.text.isEmpty());
             ui.post(() -> {
                 if (myJob != job) return;
                 lines = sentences;
